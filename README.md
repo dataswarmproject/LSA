@@ -98,8 +98,8 @@ LSA Interpreter is a comprehensive, production-ready platform designed to bridge
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/digital-trendz/lsa-interpreter.git
-   cd lsa-interpreter
+   git clone https://github.com/dataswarmproject/LSA.git
+   cd LSA
    ```
 
 2. **Install dependencies**
@@ -138,7 +138,7 @@ LSA Interpreter is a comprehensive, production-ready platform designed to bridge
 ## 📁 Project Structure
 
 ```
-lsa-interpreter/
+LSA/
 ├── app/                          # Next.js App Router
 │   ├── (auth)/                  # Authentication routes
 │   │   ├── login/
@@ -315,7 +315,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Website**: [lsa-interpreter.dz](https://lsa-interpreter.dz) (coming soon)
 - **Email**: contact@digitaltrendz.dz
-- **GitHub**: [@digital-trendz](https://github.com/digital-trendz)
+- **GitHub**: [@dataswarmproject](https://github.com/dataswarmproject)
+- **Repository**: [LSA](https://github.com/dataswarmproject/LSA)
 
 ---
 

@@ -5,6 +5,14 @@
   "description": "AI-Powered Algerian Sign Language Interpreter - مترجم لغة الإشارة الجزائرية",
   "author": "Digital Trendz",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dataswarmproject/LSA.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dataswarmproject/LSA/issues"
+  },
+  "homepage": "https://github.com/dataswarmproject/LSA#readme",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
